@@ -54,7 +54,7 @@ extension CBPurchase {
         
         guard let appStoreReceiptURL = Bundle.main.appStoreReceiptURL,
               FileManager.default.fileExists(atPath: appStoreReceiptURL.path) else {
-            debugPrint("No receipt Exist")
+            debugPrint("No receipt Exists")
             return .failure(.noReceipt)
         }
         do {
@@ -125,7 +125,7 @@ extension CBPurchase{
             case .success(let products):
                 self.syncPurhcasesWithChargebee(products: products)
             case.failure(let error):
-                debugPrint("Error While retriving products to sync with Chargebeee:",error)
+                debugPrint("Error While retrieving products to sync with Chargebee:",error)
             }
         }
     }
